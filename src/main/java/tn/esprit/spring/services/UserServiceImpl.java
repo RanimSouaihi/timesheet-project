@@ -13,8 +13,12 @@ import tn.esprit.spring.repository.UserRepository;
 @Service
 public class UserServiceImpl implements IUserService {
 
+	private final UserRepository userRepository;
+
 	@Autowired
-	UserRepository userRepository;
+	public UserServiceImpl(UserRepository userRepository) {
+		this.userRepository = userRepository;
+	}
 
 
 
